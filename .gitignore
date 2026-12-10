@@ -10,6 +10,7 @@ _기준사이트/
 *.txt
 !robots.txt
 !llms.txt
+!595abf4b8201ebf1dce40dad8f741835.txt
 .DS_Store
 Thumbs.db
 desktop.ini
