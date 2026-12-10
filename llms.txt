@@ -9,11 +9,12 @@
 - [펌 안내](https://www.riahn-geumjeong.kr/perm/): 앞머리펌·다운펌·뿌리펌·뿌리매직·베이직펌·남성 아이롱펌, 디자인 특수펌·셋팅·디지털펌·볼륨매직·매직셋팅·복구펌(S·M·L), 디자이너 시그니처 이벤트
 - [염색 안내](https://www.riahn-geumjeong.kr/color/): 남성 컬러·남성 특수컬러, 스페셜·프리미엄·프레스티지·탈색·디자인 컬러(S·M·L), 컬러체인지·무제한 탈색 이벤트, 평일 타임세일
 - [클리닉](https://www.riahn-geumjeong.kr/clinic/): 스페셜·프리미엄·프레스티지 클리닉
-- [디자이너 소개](https://www.riahn-geumjeong.kr/designers/): 원 원장(볼륨매직·레이어드컷·아이롱펌·남자 커트), 지유 헤어크리에이터(레이어드펌·엘리자벳펌·남성 컨설팅펌), 혜지 헤어크리에이터(허쉬컷·C컬펌·히피펌·시스루댄디컷), 반야 실장(히피펌·특수펌·남성 세미히피펌)
-- [갤러리](https://www.riahn-geumjeong.kr/gallery/): 매장 외관·내부·샴푸실 사진, 커트·펌·염색·클리닉 스타일(본사 공통 사진)
+- [디자이너 소개](https://www.riahn-geumjeong.kr/designers/): 반야 실장(히피펌·특수펌·남성 세미히피펌), 원 원장(볼륨매직·레이어드컷·아이롱펌·남자 커트), 지유 헤어크리에이터(레이어드펌·엘리자벳펌·남성 컨설팅펌), 혜지 헤어크리에이터(허쉬컷·C컬펌·히피펌·시스루댄디컷)
+- [갤러리](https://www.riahn-geumjeong.kr/gallery/): 매장 외관·내부·샴푸실 사진, 디자이너 시술 사진(반야 실장 히피펌, 원 원장 레이어드컷·오렌지 브라운 염색, 지유 헤어크리에이터 레이어드펌)과 본사 공통 스타일 사진
+- [블로그](https://www.riahn-geumjeong.kr/blog/): 디자이너별 시술 후기와 손질 팁, 매장 안내 글
 - [자주 묻는 질문](https://www.riahn-geumjeong.kr/faq/): 예약, 위치, 주차, 영업시간, 가격 기준, 할인, 지명 예약 등 10문항
 - [오시는 길](https://www.riahn-geumjeong.kr/location/): 주소, 지도 링크, 교통, 주차, 영업시간
-- [인재채용](https://www.riahn-geumjeong.kr/recruit/): 프리랜서 디자이너·인턴 모집
+- [인재채용](https://www.riahn-geumjeong.kr/recruit/): 파트너(인턴)·디자이너 모집, 교육 과정, 근무혜택, 지원 방법(전화·문자 031-689-4033)
 
 ## 핵심 정보
 
