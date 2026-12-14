@@ -3,8 +3,8 @@
 
 - [x] 2026-12-14 · tip-yearend-style · 연말 모임 전에 하기 좋은 헤어 스타일 (12월)
 - [x] 2026-12-14 · tip-winter-static · 겨울 머리 정전기·건조 줄이는 관리법 (겨울)
-- [ ] 히피펌 Q&A: 처음 하면 얼마나 오래가나요? · authors: banya
-- [ ] 레이어드컷 Q&A: 레이어드컷·허쉬컷·C컬 레이어드, 뭐가 다를까요? · authors: won, hyeji
+- [x] 2026-12-14 · tip-hippie-perm-qna · 히피펌 Q&A: 처음 하면 얼마나 오래가나요? · authors: banya
+- [x] 2026-12-14 · tip-layered-cut-qna · 레이어드컷 Q&A: 레이어드컷·허쉬컷·C컬 레이어드, 뭐가 다를까요? · authors: won, hyeji
 - [ ] 볼륨매직 Q&A: 매직이 뻣뻣하지 않게 나오려면? · authors: won
 - [ ] 펌 후 첫 샴푸와 드라이 순서 · authors: banya, jiyu
 - [ ] 새해 분위기 전환, 부담 없이 바꾸는 스타일 (1월) · authors: won, jiyu
