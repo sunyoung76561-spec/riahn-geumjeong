@@ -48,6 +48,11 @@
 | g-banya-7.jpg | 시스루뱅 미디엄 히피펌, 블랙, 매장 안 | 반야 | - |
 | g-banya-8.jpg | 남자 웨이브펌, 블랙 | 반야 | - |
 | g-banya-9.jpg | 블랙 롱 레이어드컷, 안쪽으로 말린 끝선 | 반야 | - |
+| g-banya-10.jpg | 다크 브라운 레이어드 웨이브펌, 시스루뱅, 셀카 | 반야 | - |
+| g-banya-11.jpg | 시스루뱅 블랙 롱 레이어드컷, 매장 안 | 반야 | - |
+| g-banya-12.jpg | 브라운 내추럴 히피펌, 매장 거울 앞 | 반야 | - |
+| g-banya-13.jpg | 블랙 롱 웨이브펌 옆모습, 매장 안 | 반야 | - |
+| g-banya-14.jpg | 블랙 레이어드 히피펌 옆모습, 매장 안 | 반야 | - |
 | g-won-1.jpg | 브라운 롱 레이어드컷, 풀뱅 | 원 | won-brown-layered-long-cut |
 | g-won-2.jpg | 오렌지 브라운 염색, 스트레이트 | 원 | won-orange-brown-color |
 | g-jiyu-1.jpg | 흑발 레이어드펌, 굵은 웨이브 | 지유 | jiyu-black-layered-perm |
