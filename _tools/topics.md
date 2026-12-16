@@ -6,8 +6,8 @@
 - [x] 2026-12-14 · tip-hippie-perm-qna · 히피펌 Q&A: 처음 하면 얼마나 오래가나요? · authors: banya
 - [x] 2026-12-14 · tip-layered-cut-qna · 레이어드컷 Q&A: 레이어드컷·허쉬컷·C컬 레이어드, 뭐가 다를까요? · authors: won, hyeji
 - [x] 2026-12-15 · tip-volume-magic-qna · 볼륨매직 Q&A: 매직이 뻣뻣하지 않게 나오려면? · authors: won
-- [ ] 펌 후 첫 샴푸와 드라이 순서 · authors: banya, jiyu
-- [ ] 새해 분위기 전환, 부담 없이 바꾸는 스타일 (1월) · authors: won, jiyu
+- [x] 2026-12-16 · tip-perm-first-shampoo · 펌 후 첫 샴푸와 드라이 순서 · authors: banya, jiyu
+- [x] 2026-12-16 · tip-newyear-change · 새해 분위기 전환, 부담 없이 바꾸는 스타일 (1월) · authors: won, jiyu
 - [ ] 레이어드펌 모음: 흑발·브라운 웨이브 비교 · authors: jiyu
 - [x] 2026-12-15 · tip-how-to-explain-style · 미용실에서 원하는 머리 설명하는 법 (사진 고르는 요령) · authors: won
 - [ ] 염색 색 오래 유지하는 법 · authors: won
