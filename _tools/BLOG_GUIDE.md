@@ -52,6 +52,11 @@
 | g-won-2.jpg | 오렌지 브라운 염색, 스트레이트 | 원 | won-orange-brown-color |
 | g-jiyu-1.jpg | 흑발 레이어드펌, 굵은 웨이브 | 지유 | jiyu-black-layered-perm |
 | g-jiyu-2.jpg | 브라운 레이어드펌 | 지유 | jiyu-brown-layered-perm |
+| g-jiyu-3.jpg | 시스루뱅 롱 레이어드컷, 다크 브라운 | 지유 | - |
+| g-jiyu-4.jpg | 남자 댄디 볼륨펌, 앞머리 내림, 블랙 | 지유 | - |
+| g-jiyu-5.jpg | 남자 가르마 웨이브펌, 블랙 | 지유 | - |
+| g-jiyu-6.jpg | 롱 레이어드 웨이브펌, 흑갈색 | 지유 | - |
+| g-jiyu-7.jpg | 애쉬브라운 염색, 앞머리, 안쪽으로 말린 끝선 | 지유 | - |
 | style-perm-1.jpg | 시스루뱅 롱 웨이브펌 (흰 배경) | 매장 대표 사진 | - |
 | style-perm-2.jpg | 롱 레이어드 웨이브 (흰 배경) | 매장 대표 사진 | - |
 | style-women-1.jpg | 중단발 레이어드, 풀뱅 (흰 배경) | 매장 대표 사진 | - |
