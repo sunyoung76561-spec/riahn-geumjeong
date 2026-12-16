@@ -45,6 +45,9 @@
 | g-banya-4.jpg | 자연스러운 히피펌, 매장 안 | 반야 | banya-natural-hippie-perm |
 | g-banya-5.jpg | 앞머리 히피펌, 매장 거울 앞 | 반야 | banya-bang-hippie-perm |
 | g-banya-6.jpg | 블랙 히피펌, 매장 안 | 반야 | banya-black-hippie-perm-care |
+| g-banya-7.jpg | 시스루뱅 미디엄 히피펌, 블랙, 매장 안 | 반야 | - |
+| g-banya-8.jpg | 남자 웨이브펌, 블랙 | 반야 | - |
+| g-banya-9.jpg | 블랙 롱 레이어드컷, 안쪽으로 말린 끝선 | 반야 | - |
 | g-won-1.jpg | 브라운 롱 레이어드컷, 풀뱅 | 원 | won-brown-layered-long-cut |
 | g-won-2.jpg | 오렌지 브라운 염색, 스트레이트 | 원 | won-orange-brown-color |
 | g-jiyu-1.jpg | 흑발 레이어드펌, 굵은 웨이브 | 지유 | jiyu-black-layered-perm |
@@ -58,7 +61,7 @@
 | style-clinic-1.jpg | 샴푸·클리닉 장면 | 매장 대표 사진 | - |
 | store-main.jpg, store-1~8.jpg | 매장 외관·내부·샴푸실·음료 바 | 매장 | - |
 
-- 디자이너 사진(g-*)을 `grid` 에 넣을 때는 `href` 에 원래 글 주소(`../../blog/<원래 글>/`)를 달고, 캡션에 디자이너 이름을 씁니다.
+- 디자이너 사진(g-*)을 `grid` 에 넣을 때는 `href` 에 원래 글 주소(`../../blog/<원래 글>/`)를 달고, 캡션에 디자이너 이름을 씁니다. 원래 글이 `-` 인 사진은 `href` 없이 씁니다.
 - 대표 사진(style-*)은 디자이너 이름 없이 "스타일 예시"로만 소개합니다.
 - 표지(cover)는 주제와 가장 가까운 사진을 고르고, 최근 4개 글과 같은 표지는 피합니다. 남자 머리처럼 맞는 사진이 없으면 매장 사진(store-*)을 표지로 씁니다.
 - 새 사진이 `images/` 에 추가되면 이 표에 한 줄 추가합니다.
