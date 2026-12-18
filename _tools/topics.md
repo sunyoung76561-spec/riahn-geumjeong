@@ -11,8 +11,8 @@
 - [x] 2026-12-17 · tip-layered-perm-collection · 레이어드펌 모음: 흑발·브라운 웨이브 비교 · authors: jiyu
 - [x] 2026-12-15 · tip-how-to-explain-style · 미용실에서 원하는 머리 설명하는 법 (사진 고르는 요령) · authors: won
 - [x] 2026-12-17 · tip-color-last-longer · 염색 색 오래 유지하는 법 · authors: won
-- [ ] 블랙빼기 Q&A: 검은 머리에서 밝은 색으로 가려면? · authors: won
-- [ ] 얼굴형별로 어울리는 앞머리 고르기 · authors: hyeji, banya
+- [x] 2026-12-18 · tip-black-removal-qna · 블랙빼기 Q&A: 검은 머리에서 밝은 색으로 가려면? · authors: won
+- [x] 2026-12-18 · tip-bangs-face-shape · 얼굴형별로 어울리는 앞머리 고르기 · authors: hyeji, banya
 - [ ] 머리 기를 때도 커트가 필요한 이유 · authors: won
 - [ ] 아이롱펌 Q&A: 일반 펌과 무엇이 다른가요? · authors: won
 - [ ] 다운펌 Q&A: 옆머리 뜨는 남자 머리 해결 · authors: won, jiyu
