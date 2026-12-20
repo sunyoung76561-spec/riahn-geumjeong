@@ -15,8 +15,8 @@
 - [x] 2026-12-18 · tip-bangs-face-shape · 얼굴형별로 어울리는 앞머리 고르기 · authors: hyeji, banya
 - [x] 2026-12-19 · tip-growing-hair-cut · 머리 기를 때도 커트가 필요한 이유 · authors: won
 - [x] 2026-12-19 · tip-iron-perm-qna · 아이롱펌 Q&A: 일반 펌과 무엇이 다른가요? · authors: won
-- [ ] 다운펌 Q&A: 옆머리 뜨는 남자 머리 해결 · authors: won, jiyu
-- [ ] 남자 커트 Q&A: 커트 주기와 스타일 유지 · authors: won
+- [x] 2026-12-20 · tip-down-perm-qna · 다운펌 Q&A: 옆머리 뜨는 남자 머리 해결 · authors: won, jiyu
+- [x] 2026-12-20 · tip-mens-cut-qna · 남자 커트 Q&A: 커트 주기와 스타일 유지 · authors: won
 - [ ] 상한 머리에 펌 해도 될까요? · authors: banya, jiyu
 - [ ] 펌과 염색 같은 날 해도 될까요? · authors: won
 - [ ] 애쉬브라운 염색, 어떤 피부톤에 어울릴까요? · authors: jiyu, hyeji

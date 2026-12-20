@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.riahn-geumjeong.kr/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/"/>
@@ -549,5 +549,19 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-iron-perm-qna/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-iron-perm-qna/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-down-perm-qna/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-down-perm-qna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-down-perm-qna/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-mens-cut-qna/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-mens-cut-qna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-mens-cut-qna/"/>
   </url>
 </urlset>
