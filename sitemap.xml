@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.riahn-geumjeong.kr/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/"/>
@@ -563,5 +563,19 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-mens-cut-qna/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-mens-cut-qna/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-damaged-hair-perm-qna/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-damaged-hair-perm-qna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-damaged-hair-perm-qna/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-ash-brown-skin-tone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-ash-brown-skin-tone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-ash-brown-skin-tone/"/>
   </url>
 </urlset>
