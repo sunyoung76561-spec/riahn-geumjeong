@@ -21,8 +21,8 @@
 - [x] 2026-12-22 · tip-perm-color-same-day · 펌과 염색 같은 날 해도 될까요? · authors: won
 - [x] 2026-12-21 · tip-ash-brown-skin-tone · 애쉬브라운 염색, 어떤 피부톤에 어울릴까요? · authors: jiyu, hyeji
 - [x] 2026-12-22 · tip-clinic-how-often · 클리닉 Q&A: 클리닉은 얼마나 자주 받아야 하나요? · authors: won
-- [ ] 금정역 미용실 처음 오실 때 알아 두면 좋은 것 (위치·주차·예약) · authors: (매장)
-- [ ] 시스루뱅·풀뱅·사이드뱅 앞머리 비교 · authors: hyeji, banya
+- [x] 2026-12-23 · tip-first-visit-guide · 금정역 미용실 처음 오실 때 알아 두면 좋은 것 (위치·주차·예약) · authors: (매장)
+- [x] 2026-12-23 · tip-bangs-type-compare · 시스루뱅·풀뱅·사이드뱅 앞머리 비교 · authors: hyeji, banya
 - [ ] 엘리자벳펌·그레이스펌은 어떤 펌인가요? · authors: jiyu
 - [ ] 출근 준비 10분, 손질 쉬운 직장인 헤어 · authors: won, hyeji
 - [ ] 히피펌 후 컬 살리는 집 손질법 (드라이·에센스) · authors: banya
