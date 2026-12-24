@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.riahn-geumjeong.kr/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/"/>
@@ -605,5 +605,19 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-bangs-type-compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-bangs-type-compare/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-elizabeth-grace-perm/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-elizabeth-grace-perm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-elizabeth-grace-perm/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-office-easy-hair/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-office-easy-hair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-office-easy-hair/"/>
   </url>
 </urlset>

@@ -23,8 +23,8 @@
 - [x] 2026-12-22 · tip-clinic-how-often · 클리닉 Q&A: 클리닉은 얼마나 자주 받아야 하나요? · authors: won
 - [x] 2026-12-23 · tip-first-visit-guide · 금정역 미용실 처음 오실 때 알아 두면 좋은 것 (위치·주차·예약) · authors: (매장)
 - [x] 2026-12-23 · tip-bangs-type-compare · 시스루뱅·풀뱅·사이드뱅 앞머리 비교 · authors: hyeji, banya
-- [ ] 엘리자벳펌·그레이스펌은 어떤 펌인가요? · authors: jiyu
-- [ ] 출근 준비 10분, 손질 쉬운 직장인 헤어 · authors: won, hyeji
+- [x] 2026-12-24 · tip-elizabeth-grace-perm · 엘리자벳펌·그레이스펌은 어떤 펌인가요? · authors: jiyu
+- [x] 2026-12-24 · tip-office-easy-hair · 출근 준비 10분, 손질 쉬운 직장인 헤어 · authors: won, hyeji
 - [ ] 히피펌 후 컬 살리는 집 손질법 (드라이·에센스) · authors: banya
 - [ ] 오후만 되면 납작해지는 머리, 뿌리 볼륨 살리는 법 · authors: won
 - [ ] 졸업·입학 시즌 단정한 스타일 (2월) · authors: won, hyeji
