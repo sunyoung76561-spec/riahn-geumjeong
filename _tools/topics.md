@@ -25,9 +25,29 @@
 - [x] 2026-12-23 · tip-bangs-type-compare · 시스루뱅·풀뱅·사이드뱅 앞머리 비교 · authors: hyeji, banya
 - [x] 2026-12-24 · tip-elizabeth-grace-perm · 엘리자벳펌·그레이스펌은 어떤 펌인가요? · authors: jiyu
 - [x] 2026-12-24 · tip-office-easy-hair · 출근 준비 10분, 손질 쉬운 직장인 헤어 · authors: won, hyeji
-- [ ] 히피펌 후 컬 살리는 집 손질법 (드라이·에센스) · authors: banya
-- [ ] 오후만 되면 납작해지는 머리, 뿌리 볼륨 살리는 법 · authors: won
+- [x] 2026-12-25 · tip-hippie-perm-home-care · 히피펌 후 컬 살리는 집 손질법 (드라이·에센스) · authors: banya
+- [x] 2026-12-25 · tip-root-volume-flat-hair · 오후만 되면 납작해지는 머리, 뿌리 볼륨 살리는 법 · authors: won
 - [ ] 졸업·입학 시즌 단정한 스타일 (2월) · authors: won, hyeji
 - [ ] 봄 웜톤 브라운 컬러 고르기 (2~3월) · authors: won, jiyu
 - [ ] 세미히피펌 Q&A: 남자도 히피펌 할 수 있나요? · authors: banya
 - [ ] 레이어드C컬펌 Q&A: 끝선만 말아도 달라 보일까요? · authors: won
+- [ ] 군포 미용실 Q&A: 단발 C컬펌, 어깨에 닿는 길이도 괜찮을까요? · authors: won, hyeji
+- [ ] 산본 미용실 Q&A: 흰머리 염색과 새치 커버, 무엇이 다를까요? · authors: won
+- [ ] 뿌리염색 Q&A: 자란 부분만 염색해도 색이 맞을까요? · authors: jiyu
+- [ ] 남자 가르마펌 Q&A: 5:5·6:4 가르마, 어떻게 고를까요? · authors: jiyu
+- [ ] 남자 투블럭 Q&A: 투블럭 유지하려면 얼마나 자주 다듬어야 하나요? · authors: won
+- [ ] 겨울 두피 건조·각질 관리, 샴푸 습관부터 (1월) · authors: won
+- [ ] 매직 Q&A: 일반 매직과 볼륨매직은 어떻게 다른가요? · authors: won
+- [ ] 곱슬머리 손질 Q&A: 매직 없이 차분하게 할 수 있을까요? · authors: banya
+- [ ] 허쉬컷 Q&A: 숱이 적어도 허쉬컷 할 수 있나요? · authors: won, hyeji
+- [ ] 히피펌 Q&A: 짧은 머리도 히피펌이 어울릴까요? · authors: banya
+- [ ] 염색 후 첫 샴푸, 언제부터 감아도 될까요? · authors: jiyu
+- [ ] 브라운 염색 톤 고르기: 밀크브라운·초코브라운·애쉬브라운 비교 · authors: won, jiyu
+- [ ] 펌이 빨리 풀리는 이유와 오래가게 하는 습관 · authors: banya, jiyu
+- [ ] 고데기·드라이 열 손상 줄이는 법 · authors: won
+- [ ] 머리 묶었을 때 예쁜 커트 라인 고르기 · authors: hyeji
+- [ ] 설 연휴 전 헤어 준비, 언제 미용실 가면 좋을까요? (1~2월) · authors: won
+- [ ] 봄맞이 가벼운 레이어드컷 (3월) · authors: won, hyeji
+- [ ] 산본·금정 직장인 남자 머리, 손질 쉬운 댄디컷 · authors: won
+- [ ] 클리닉 Q&A: 펌·염색 전에 클리닉 받으면 도움이 될까요? · authors: jiyu
+- [ ] 금정역 미용실 예약 Q&A: 디자이너 고르는 법과 상담 준비 · authors: (매장)
