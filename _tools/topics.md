@@ -27,8 +27,8 @@
 - [x] 2026-12-24 · tip-office-easy-hair · 출근 준비 10분, 손질 쉬운 직장인 헤어 · authors: won, hyeji
 - [x] 2026-12-25 · tip-hippie-perm-home-care · 히피펌 후 컬 살리는 집 손질법 (드라이·에센스) · authors: banya
 - [x] 2026-12-25 · tip-root-volume-flat-hair · 오후만 되면 납작해지는 머리, 뿌리 볼륨 살리는 법 · authors: won
-- [ ] 졸업·입학 시즌 단정한 스타일 (2월) · authors: won, hyeji
-- [ ] 봄 웜톤 브라운 컬러 고르기 (2~3월) · authors: won, jiyu
+- [x] 2026-12-26 · tip-graduation-neat-style · 졸업·입학 시즌 단정한 스타일 (2월) · authors: won, hyeji
+- [x] 2026-12-26 · tip-spring-warm-brown · 봄 웜톤 브라운 컬러 고르기 (2~3월) · authors: won, jiyu
 - [ ] 세미히피펌 Q&A: 남자도 히피펌 할 수 있나요? · authors: banya
 - [ ] 레이어드C컬펌 Q&A: 끝선만 말아도 달라 보일까요? · authors: won
 - [ ] 군포 미용실 Q&A: 단발 C컬펌, 어깨에 닿는 길이도 괜찮을까요? · authors: won, hyeji
