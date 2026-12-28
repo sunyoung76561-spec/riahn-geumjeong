@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.riahn-geumjeong.kr/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/"/>
@@ -661,5 +661,19 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-gray-hair-color-cover/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-gray-hair-color-cover/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-layered-c-curl-perm/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-layered-c-curl-perm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-layered-c-curl-perm/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-root-color-qna/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-root-color-qna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-root-color-qna/"/>
   </url>
 </urlset>
