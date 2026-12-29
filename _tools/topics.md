@@ -31,11 +31,11 @@
 - [x] 2026-12-26 · tip-spring-warm-brown · 봄 웜톤 브라운 컬러 고르기 (2~3월) · authors: won, jiyu
 - [x] 2026-12-27 · tip-mens-semi-hippie-perm · 세미히피펌 Q&A: 남자도 히피펌 할 수 있나요? · authors: banya
 - [x] 2026-12-28 · tip-layered-c-curl-perm · 레이어드C컬펌 Q&A: 끝선만 말아도 달라 보일까요? · authors: won
-- [ ] 군포 미용실 Q&A: 단발 C컬펌, 어깨에 닿는 길이도 괜찮을까요? · authors: won, hyeji
+- [x] 2026-12-29 · tip-bob-c-curl-perm · 군포 미용실 Q&A: 단발 C컬펌, 어깨에 닿는 길이도 괜찮을까요? · authors: won, hyeji
 - [x] 2026-12-27 · tip-gray-hair-color-cover · 산본 미용실 Q&A: 흰머리 염색과 새치 커버, 무엇이 다를까요? · authors: won
 - [x] 2026-12-28 · tip-root-color-qna · 뿌리염색 Q&A: 자란 부분만 염색해도 색이 맞을까요? · authors: jiyu
 - [ ] 남자 가르마펌 Q&A: 5:5·6:4 가르마, 어떻게 고를까요? · authors: jiyu
-- [ ] 남자 투블럭 Q&A: 투블럭 유지하려면 얼마나 자주 다듬어야 하나요? · authors: won
+- [x] 2026-12-29 · tip-mens-two-block-qna · 남자 투블럭 Q&A: 투블럭 유지하려면 얼마나 자주 다듬어야 하나요? · authors: won
 - [ ] 겨울 두피 건조·각질 관리, 샴푸 습관부터 (1월) · authors: won
 - [ ] 매직 Q&A: 일반 매직과 볼륨매직은 어떻게 다른가요? · authors: won
 - [ ] 곱슬머리 손질 Q&A: 매직 없이 차분하게 할 수 있을까요? · authors: banya
