@@ -37,9 +37,9 @@
 - [x] 2026-12-30 · tip-mens-parting-perm-qna · 남자 가르마펌 Q&A: 5:5·6:4 가르마, 어떻게 고를까요? · authors: jiyu
 - [x] 2026-12-29 · tip-mens-two-block-qna · 남자 투블럭 Q&A: 투블럭 유지하려면 얼마나 자주 다듬어야 하나요? · authors: won
 - [x] 2026-12-30 · tip-winter-scalp-care · 겨울 두피 건조·각질 관리, 샴푸 습관부터 (1월) · authors: won
-- [ ] 매직 Q&A: 일반 매직과 볼륨매직은 어떻게 다른가요? · authors: won
-- [ ] 곱슬머리 손질 Q&A: 매직 없이 차분하게 할 수 있을까요? · authors: banya
-- [ ] 허쉬컷 Q&A: 숱이 적어도 허쉬컷 할 수 있나요? · authors: won, hyeji
+- [x] 2026-12-31 · 건너뜀(tip-volume-magic-qna 와 같은 주제) · 매직 Q&A: 일반 매직과 볼륨매직은 어떻게 다른가요? · authors: won
+- [x] 2026-12-31 · tip-frizzy-hair-without-magic · 곱슬머리 손질 Q&A: 매직 없이 차분하게 할 수 있을까요? · authors: banya
+- [x] 2026-12-31 · tip-hush-cut-thin-hair-qna · 허쉬컷 Q&A: 숱이 적어도 허쉬컷 할 수 있나요? · authors: won, hyeji
 - [ ] 히피펌 Q&A: 짧은 머리도 히피펌이 어울릴까요? · authors: banya
 - [ ] 염색 후 첫 샴푸, 언제부터 감아도 될까요? · authors: jiyu
 - [ ] 브라운 염색 톤 고르기: 밀크브라운·초코브라운·애쉬브라운 비교 · authors: won, jiyu
