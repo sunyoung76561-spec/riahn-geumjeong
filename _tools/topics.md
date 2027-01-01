@@ -40,8 +40,8 @@
 - [x] 2026-12-31 · 건너뜀(tip-volume-magic-qna 와 같은 주제) · 매직 Q&A: 일반 매직과 볼륨매직은 어떻게 다른가요? · authors: won
 - [x] 2026-12-31 · tip-frizzy-hair-without-magic · 곱슬머리 손질 Q&A: 매직 없이 차분하게 할 수 있을까요? · authors: banya
 - [x] 2026-12-31 · tip-hush-cut-thin-hair-qna · 허쉬컷 Q&A: 숱이 적어도 허쉬컷 할 수 있나요? · authors: won, hyeji
-- [ ] 히피펌 Q&A: 짧은 머리도 히피펌이 어울릴까요? · authors: banya
-- [ ] 염색 후 첫 샴푸, 언제부터 감아도 될까요? · authors: jiyu
+- [x] 2027-01-01 · tip-short-hippie-perm-qna · 히피펌 Q&A: 짧은 머리도 히피펌이 어울릴까요? · authors: banya
+- [x] 2027-01-01 · tip-color-first-shampoo · 염색 후 첫 샴푸, 언제부터 감아도 될까요? · authors: jiyu
 - [ ] 브라운 염색 톤 고르기: 밀크브라운·초코브라운·애쉬브라운 비교 · authors: won, jiyu
 - [ ] 펌이 빨리 풀리는 이유와 오래가게 하는 습관 · authors: banya, jiyu
 - [ ] 고데기·드라이 열 손상 줄이는 법 · authors: won
