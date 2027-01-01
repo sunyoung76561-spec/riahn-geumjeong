@@ -732,4 +732,18 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-color-first-shampoo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-color-first-shampoo/"/>
   </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-perm-fade/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-perm-fade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-perm-fade/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-tied-hair-cut/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-tied-hair-cut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-tied-hair-cut/"/>
+  </url>
 </urlset>
