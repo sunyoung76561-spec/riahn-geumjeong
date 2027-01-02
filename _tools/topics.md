@@ -42,9 +42,9 @@
 - [x] 2026-12-31 · tip-hush-cut-thin-hair-qna · 허쉬컷 Q&A: 숱이 적어도 허쉬컷 할 수 있나요? · authors: won, hyeji
 - [x] 2027-01-01 · tip-short-hippie-perm-qna · 히피펌 Q&A: 짧은 머리도 히피펌이 어울릴까요? · authors: banya
 - [x] 2027-01-01 · tip-color-first-shampoo · 염색 후 첫 샴푸, 언제부터 감아도 될까요? · authors: jiyu
-- [ ] 브라운 염색 톤 고르기: 밀크브라운·초코브라운·애쉬브라운 비교 · authors: won, jiyu
+- [x] 2027-01-02 · tip-brown-color-tone · 브라운 염색 톤 고르기: 밀크브라운·초코브라운·애쉬브라운 비교 · authors: won, jiyu
 - [x] 2027-01-01 · tip-perm-fade · 펌이 빨리 풀리는 이유와 오래가게 하는 습관 · authors: banya, jiyu
-- [ ] 고데기·드라이 열 손상 줄이는 법 · authors: won
+- [x] 2027-01-02 · tip-heat-damage-care · 고데기·드라이 열 손상 줄이는 법 · authors: won
 - [x] 2027-01-01 · tip-tied-hair-cut · 머리 묶었을 때 예쁜 커트 라인 고르기 · authors: hyeji
 - [ ] 설 연휴 전 헤어 준비, 언제 미용실 가면 좋을까요? (1~2월) · authors: won
 - [ ] 봄맞이 가벼운 레이어드컷 (3월) · authors: won, hyeji

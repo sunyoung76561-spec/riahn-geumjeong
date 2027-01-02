@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://www.riahn-geumjeong.kr/blog/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/"/>
@@ -745,5 +745,19 @@
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-tied-hair-cut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-tied-hair-cut/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-brown-color-tone/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-brown-color-tone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-brown-color-tone/"/>
+  </url>
+  <url>
+    <loc>https://www.riahn-geumjeong.kr/blog/tip-heat-damage-care/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.riahn-geumjeong.kr/blog/tip-heat-damage-care/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.riahn-geumjeong.kr/blog/tip-heat-damage-care/"/>
   </url>
 </urlset>
